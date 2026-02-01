@@ -220,19 +220,3 @@ Run Gold layer scripts to generate analytical tables and summaries.
 * Advanced customer segmentation & ML models
 
 ---
-
-## 👤 Author
-
-**Divya Pathak**
-*Data Engineer | Azure | Databricks | Power BI*
-
----
-
-## 📄 License
-
-This project is for **educational and portfolio purposes**.
-You are free to adapt and extend it for learning or internal use.
-
----
-
-⭐ If you find this project useful, don’t forget to **star the repository**!
