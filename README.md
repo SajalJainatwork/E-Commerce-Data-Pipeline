@@ -1,7 +1,5 @@
 ![sv](https://github.com/user-attachments/assets/91b74f1a-44c1-47f0-9047-6d923ffc3d6b)
 
-![sv1](https://github.com/user-attachments/assets/1f2c4af6-68dd-4d84-bb77-b8dd42ef6fce)
-
 # E-Commerce Analytics Data Pipeline (Azure Databricks)
 
 An end-to-end **E-Commerce Analytics Platform** built on **Azure Data Lake + Azure Databricks** using the **Medallion Architecture (Bronze → Silver → Gold)**.
